@@ -20,9 +20,9 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 <img align="left" width="90" src="https://media.tenor.com/aUaaMIIkHNIAAAAj/wuwa-wuthering-waves.gif" alt="Chisa studying sticker"/>
 
-**Building**: [dashboard-builder](https://github.com/adam-riffi/dashboard-builder) and [gacha-hub](https://github.com/adam-riffi/gacha-hub)<br/>
-**Learning**: DevOps, and systems development in Rust<br/>
-**Exploring**: predictive modelling and quantitative analysis
+&nbsp;&nbsp;&nbsp;**Building**: [dashboard-builder](https://github.com/adam-riffi/dashboard-builder) and [gacha-hub](https://github.com/adam-riffi/gacha-hub)<br/>
+&nbsp;&nbsp;&nbsp;**Learning**: DevOps, and systems development in Rust<br/>
+&nbsp;&nbsp;&nbsp;**Exploring**: predictive modelling and quantitative analysis
 
 <br clear="left"/>
 
@@ -126,13 +126,13 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 <img align="left" width="90" src="https://media.tenor.com/VGiqy3qbcQwAAAAj/wuwa-wuthering-waves.gif" alt="Chisa shy sticker"/>
 
 <!-- TODO: replace each # with the real link -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](#)
+&nbsp;&nbsp;&nbsp;[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](#)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](#)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat-square&logo=bluesky&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-555555?style=flat-square)](#)
 
-Always happy to talk data, systems and AI, or your latest pulls.
+&nbsp;&nbsp;&nbsp;Always happy to talk data, systems and AI, or your latest pulls.
 
 <br clear="left"/>
 
