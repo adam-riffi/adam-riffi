@@ -18,13 +18,13 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 ## Current focus
 
-<img align="right" width="90" src="https://media.tenor.com/aUaaMIIkHNIAAAAj/wuwa-wuthering-waves.gif" alt="Chisa studying sticker"/>
+<img align="left" hspace="10" width="90" src="https://media.tenor.com/aUaaMIIkHNIAAAAj/wuwa-wuthering-waves.gif" alt="Chisa studying sticker"/>
 
 **Building**: [dashboard-builder](https://github.com/adam-riffi/dashboard-builder) and [gacha-hub](https://github.com/adam-riffi/gacha-hub)<br/>
 **Learning**: DevOps, and systems development in Rust<br/>
 **Exploring**: predictive modelling and quantitative analysis
 
-<br clear="right"/>
+<br clear="left"/>
 
 <table>
   <tr>
@@ -123,7 +123,7 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 ## Contact
 
-<img align="right" width="90" src="https://media.tenor.com/VGiqy3qbcQwAAAAj/wuwa-wuthering-waves.gif" alt="Chisa shy sticker"/>
+<img align="left" hspace="10" width="90" src="https://media.tenor.com/VGiqy3qbcQwAAAAj/wuwa-wuthering-waves.gif" alt="Chisa shy sticker"/>
 
 <!-- TODO: replace each # with the real link -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](#)
@@ -134,7 +134,7 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 Always happy to talk data, systems and AI, or your latest pulls.
 
-<br clear="right"/>
+<br clear="left"/>
 
 ---
 
