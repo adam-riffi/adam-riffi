@@ -50,6 +50,8 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 ## Tech stack
 
+<img align="right" width="90" src="https://media.tenor.com/zmlStJPGu3AAAAAj/wuwa-wuthering-waves.gif" alt="Buling sticker"/>
+
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -108,18 +110,6 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <br clear="both"/>
-
-## Featured projects
-
-<img align="right" width="90" src="https://media.tenor.com/zmlStJPGu3AAAAAj/wuwa-wuthering-waves.gif" alt="Buling sticker"/>
-
-<!-- TODO: add repository links as each project goes public -->
-- **Portfolio site**: a personal website in React
-- **Afterdark**: a top-down 2D action-adventure game in Unity
-- **omikuji**: a gacha plugin for Obsidian, in TypeScript
-- **Data visualisation**: generative visuals in TouchDesigner
-
-<br clear="right"/>
 
 ## Contact
 
