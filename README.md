@@ -8,23 +8,23 @@
 
 <br clear="both"/>
 
-<img align="right" width="110" src="https://media.tenor.com/lECskjOuUIwAAAAj/wuthering-waves-cartethiya.gif" alt="Cartethiya sticker"/>
-
 ## About
+
+<img align="right" width="90" src="https://media.tenor.com/lECskjOuUIwAAAAj/wuthering-waves-cartethiya.gif" alt="Cartethiya sticker"/>
 
 Greetings, the name's Adam, data engineer at Bouygues Telecom and software engineering student at Epitech. I work on data pipelines during the day, and in my own time I explore systems and engines, as well as AI-driven predictive modelling for quantitative finance. Away from the keyboard, you'll find me in gacha games, trading card games, anime, painting Warhammer miniatures and learning languages.
 
 <br clear="right"/>
 
-<img align="left" width="110" src="https://media.tenor.com/aUaaMIIkHNIAAAAj/wuwa-wuthering-waves.gif" alt="Chisa studying sticker"/>
-
 ## Current focus
+
+<img align="right" width="90" src="https://media.tenor.com/aUaaMIIkHNIAAAAj/wuwa-wuthering-waves.gif" alt="Chisa studying sticker"/>
 
 **Building**: [dashboard-builder](https://github.com/adam-riffi/dashboard-builder) and [gacha-hub](https://github.com/adam-riffi/gacha-hub)<br/>
 **Learning**: DevOps, and systems development in Rust<br/>
 **Exploring**: predictive modelling and quantitative analysis
 
-<br clear="left"/>
+<br clear="right"/>
 
 <table>
   <tr>
@@ -109,9 +109,9 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 <br clear="both"/>
 
-<img align="right" width="110" src="https://media.tenor.com/zmlStJPGu3AAAAAj/wuwa-wuthering-waves.gif" alt="Buling sticker"/>
-
 ## Featured projects
+
+<img align="right" width="90" src="https://media.tenor.com/zmlStJPGu3AAAAAj/wuwa-wuthering-waves.gif" alt="Buling sticker"/>
 
 <!-- TODO: add repository links as each project goes public -->
 - **Portfolio site**: a personal website in React
@@ -121,9 +121,9 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 <br clear="right"/>
 
-<img align="left" width="110" src="https://media.tenor.com/VGiqy3qbcQwAAAAj/wuwa-wuthering-waves.gif" alt="Chisa shy sticker"/>
-
 ## Contact
+
+<img align="right" width="90" src="https://media.tenor.com/VGiqy3qbcQwAAAAj/wuwa-wuthering-waves.gif" alt="Chisa shy sticker"/>
 
 <!-- TODO: replace each # with the real link -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](#)
@@ -134,7 +134,7 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 
 Always happy to talk data, systems and AI, or your latest pulls.
 
-<br clear="left"/>
+<br clear="right"/>
 
 ---
 
