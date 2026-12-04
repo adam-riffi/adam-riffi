@@ -123,9 +123,3 @@ Greetings, the name's Adam, data engineer at Bouygues Telecom and software engin
 [![Email](https://img.shields.io/badge/Email-555555?style=flat-square)](#)
 
 &nbsp;&nbsp;&nbsp;Always happy to talk data, systems and AI, or your latest pulls.
-
-<br clear="left"/>
-
----
-
-<sub>Stickers: Chisa, Buling and Cartethiya from Wuthering Waves. Characters belong to Kuro Games.</sub>
